@@ -2,7 +2,7 @@
 
 *Full Stack Software Engineer · React · Node.js · TypeScript · PostgreSQL · AWS · 🇧🇷 São Paulo, Brazil*
 
-[LinkedIn](https://www.linkedin.com/in/lucasrbordignon/) · [Email](mailto:lucas.r.bordignon@gmail.com) · [Resume](./cv.md) · [Download PDF Resume](https://docs.google.com/document/d/1DKrN9XthLX0C-Fzhe9fyvF61RKtktdWUltfsqZrYaJw/export?format=pdf)
+[LinkedIn](https://www.linkedin.com/in/lucasrbordignon/) · [Email](mailto:lucas.r.bordignon@gmail.com)
 
 ---
 
